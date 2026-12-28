@@ -1,0 +1,6 @@
+figure,metric,unit,before,after
+7.2.1,FRAG6 inuse,contexts,0,220
+7.2.1,FRAG6 memory,bytes,0,547360
+7.2.1,Ip6ReasmReqds,requests,0,220
+8.1.4,IPv4 drop count,packets,,3
+8.1.4,IPv4 drop volume,bytes,,180

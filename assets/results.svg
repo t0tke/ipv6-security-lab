@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 234" width="900" height="234" role="img" aria-labelledby="title">
+<title id="title">Reassembly observations before and during the trial, figure 7.2.1</title>
+<rect width="900" height="234" fill="#102c44" rx="14"/>
+<g fill="#fff" font-family="DejaVu Sans, sans-serif">
+<text x="32" y="40" font-size="19" font-weight="bold">IPv6 reassembly · Linux client</text>
+<text x="866" y="40" text-anchor="end" font-size="15">Thesis / Figure 7.2.1</text>
+<path d="M32 58H868 M299 77V168 M596 77V168" stroke="#638094"/>
+<g font-size="16"><text x="32" y="97">Active contexts</text><text x="328" y="97">Memory (bytes)</text><text x="622" y="97">Ip6ReasmReqds</text></g>
+<g font-size="32" fill="#7de2ce" font-weight="bold"><text x="32" y="147">0 → 220</text><text x="328" y="147">0 → 547,360</text><text x="622" y="147">0 → 220</text></g>
+<text x="32" y="205" font-size="16">The measurements show resource use. The study did not establish a service outage.</text>
+</g></svg>

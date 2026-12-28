@@ -1,0 +1,21 @@
+# Allow only reviewed portfolio files.
+*
+!/.gitignore
+!/.dockerignore
+!/README.md
+!/SECURITY.md
+!/THIRD_PARTY_NOTICES.md
+!/docs/
+!/docs/architecture.md
+!/docs/research.md
+!/reference/
+!/reference/Dockerfile.endpoint
+!/reference/Dockerfile.router
+!/reference/radvd.conf
+!/academic/
+!/academic/measurements.csv
+!/assets/
+!/assets/topology.svg
+!/assets/results.svg
+!/docs/scripts.md
+!/academic/README.md
